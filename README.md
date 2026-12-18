@@ -15,11 +15,11 @@ so fees and rugs cannot sink the bankroll.
 - Buys only organic-looking openings: the creator's own buy is modest, a
   handful (not a crowd) of other wallets are buying, the creator has not
   sold, sells are a small share of buys, the curve already holds at least
-  1.5 SOL of real reserve, and price has risen but not run away from its
+  4.5 SOL of real reserve, and price has risen but not run away from its
   creation price.
 - Takes profit in two steps (half at +25%, the rest on an 18% trailing stop),
-  cuts losers at -12%, exits at once if the creator sells, and never holds
-  past 60 slots or through 30 stale slots.
+  cuts losers at -8%, exits at once if the creator sells, and never holds
+  past 30 slots or through 30 stale slots.
 - Size is 0.06 SOL per launch (capped at 1% of real reserve), at most 4
   concurrent positions, and a 0.35 SOL loss budget pauses new entries well
   before the 50% drawdown guardrail.

@@ -20,22 +20,22 @@ const SOL = 1_000_000_000n;
 // Entry filter (lamports / slots / ratios).
 const MIN_AGE = 1; // slots after create before deciding
 const MAX_AGE = 6; // last slot at which a first buy may be decided
-const MIN_REAL = 1_500_000_000n; // 1.5 SOL real reserve: 1% cap then allows >=0.015
+const MIN_REAL = 4_500_000_000n; // 4.5 SOL real reserve: 1% cap then allows >=0.045
 const MAX_REAL = 25_000_000_000n;
 const MAX_DEV_BUY = 1_500_000_000n;
-const MIN_BUYERS = 1;
+const MIN_BUYERS = 2;
 const MAX_BUYERS = 4;
 const MAX_SELL_RATIO = 0.25; // other-wallet sells / all buys, by SOL
-const MAX_RUNUP = 1.8; // price vs creation price
+const MAX_RUNUP = 1.4; // price vs creation price
 const STAKE = 60_000_000n; // 0.06 SOL target per launch
 const MIN_BUY = 15_000_000n; // 0.015 SOL, above the 0.01 round-trip minimum
 const BUY_SLIP_BPS = 800;
 const MAX_MAIN = 4; // concurrent sniper positions (harness cap is 5)
 // Exits.
 const TP1 = 1.25; // sell half at +25% over cost
-const STOP = 0.88; // cut at -12% of cost
+const STOP = 0.92; // cut at -8% of cost
 const TRAIL = 0.82; // after TP1, exit 18% below best value
-const MAX_HOLD = 60; // slots
+const MAX_HOLD = 30; // slots
 const STALE = 30; // slots without a trade while held
 // Risk / pacing.
 const LOSS_BUDGET = 350_000_000n; // pause entries if equity is 0.35 SOL under start
